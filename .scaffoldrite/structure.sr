@@ -1,0 +1,26 @@
+folder public {
+  file file.svg
+  file globe.svg
+  file next.svg
+  file vercel.svg
+  file window.svg
+}
+folder src {
+  folder app {
+    file favicon.ico
+    file globals.css
+    file layout.tsx
+    file page.tsx
+  }
+  folder sam {
+  }
+}
+file .gitignore
+file biome.json
+file next-env.d.ts
+file next.config.ts
+file package-lock.json
+file package.json
+file postcss.config.mjs
+file README.md
+file tsconfig.json

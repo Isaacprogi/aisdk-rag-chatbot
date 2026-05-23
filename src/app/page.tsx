@@ -1,5 +1,21 @@
 import Image from "next/image";
 
+
+interface Point {
+  x:number;
+  y:number;
+}
+
+const rect = { x: 33, y: 3, width: 30, height: 80 };
+
+const logPoint =(p:Point) => {
+  console.log(p)
+}
+
+
+logPoint(rect)
+
+
 export default function Home() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
